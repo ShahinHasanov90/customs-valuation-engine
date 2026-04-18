@@ -1,0 +1,51 @@
+{
+  "name": "customs-valuation-engine",
+  "version": "0.1.0",
+  "description": "WCO/WTO customs valuation engine computing assessable value of imported goods under the six valuation methods",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "example": "tsx examples/basic-usage.ts",
+    "clean": "rm -rf dist coverage"
+  },
+  "keywords": [
+    "customs",
+    "valuation",
+    "wco",
+    "wto",
+    "trade",
+    "incoterm",
+    "duty"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.5.0"
+  }
+}
