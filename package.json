@@ -1,7 +1,7 @@
 {
-  "name": "customs-valuation-engine",
+  "name": "import-valuation-engine",
   "version": "0.1.0",
-  "description": "WCO/WTO customs valuation engine computing assessable value of imported goods under the six valuation methods",
+  "description": "WCO/WTO import valuation engine computing assessable value of imported goods under the six valuation methods",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -28,7 +28,7 @@
     "clean": "rm -rf dist coverage"
   },
   "keywords": [
-    "customs",
+    "import",
     "valuation",
     "wco",
     "wto",

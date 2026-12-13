@@ -1,7 +1,7 @@
-# customs-valuation-engine
+# import-valuation-engine
 
-A TypeScript library implementing the WCO/WTO customs valuation framework. Given a
-`Consignment`, the engine computes the customs value of imported goods according to the
+A TypeScript library implementing the WCO/WTO import valuation framework. Given a
+`Consignment`, the engine computes the assessable value of imported goods according to the
 six sequential valuation methods set out in the WTO Valuation Agreement, applies the
 standard additions to the Price Actually Paid or Payable (PAPP), and returns a
 `Valuation` containing the method used, the assessable value, a breakdown of every
@@ -55,7 +55,7 @@ See `src/adjustments/incotermRules.ts` for the full matrix.
 ## Usage
 
 ```ts
-import { ValuationOrchestrator, Incoterm } from 'customs-valuation-engine';
+import { ValuationOrchestrator, Incoterm } from 'import-valuation-engine';
 
 const orchestrator = new ValuationOrchestrator();
 
@@ -103,5 +103,5 @@ input, `vitest` for tests, and `tsup` for building a dual CJS/ESM bundle.
 ## References
 
 - WTO Agreement on Implementation of Article VII of the GATT 1994
-- WCO Technical Committee on Customs Valuation — Advisory Opinions and Commentaries
+- WCO Technical Committee on Valuation — Advisory Opinions and Commentaries
 - Incoterms 2020 (ICC publication 723E)
